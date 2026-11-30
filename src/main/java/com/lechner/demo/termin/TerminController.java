@@ -2,19 +2,15 @@ package com.lechner.demo.termin;
 
 import java.util.List;
 
-import org.springframework.beans.factory.annotation.Autowired;
+import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-/**
- * The Class TerminController.
- */
 @RestController
+@RequiredArgsConstructor
 public class TerminController {
 	
-	/** The repo. */
-	@Autowired
-	private  TerminRepository repo;
+	private final TerminRepository repo;
 
 	/**
 	 * Gets the termine.
